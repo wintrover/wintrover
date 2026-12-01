@@ -2,9 +2,9 @@
 
 **Founder of [Archright](https://github.com/archright)**
 
-Building **Axiom** — verification infrastructure for **AI-generated software**.
+Building **Axiom** — verification infrastructure for software.
 
-I work on making AI-generated code **traceable, deterministic, and formally verifiable**.
+I work on making code **traceable, deterministic, and formally verifiable**.
 
 ---
 
@@ -32,7 +32,7 @@ The organization behind my work in **AI-native software reliability and verifica
 
 ### Axiom
 
-A deterministic integrity engine for verifying **AI-generated software**.
+A deterministic integrity engine for verifying software.
 
 Axiom turns software claims into **machine-checkable verification results and provenance-bearing evidence**.
 
